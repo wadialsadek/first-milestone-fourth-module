@@ -1,0 +1,19 @@
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    margin-right: 10px;
+    padding: 0px 8px;
+}
+nav ul li:hover{
+    background-color: rgb(91, 224, 147);
+    border-radius: 20px;
+}
+nav ul li a{
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: black;
+    font-weight: bolder;
+}
