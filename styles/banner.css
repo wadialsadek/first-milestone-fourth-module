@@ -1,0 +1,30 @@
+body{
+    background-color: #eedada;
+    border: 3px solid red;
+    margin: 0 auto;
+    max-width: 1280px;
+}
+.banner{
+    display: flex;
+    background-color: lightblue;
+    padding: 20px;
+    align-items: center;
+}
+.banner-content{
+    flex: 1;
+    text-align: center;
+}
+.banner-content button{
+    background-color: red;
+    padding: 5px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+.banner-img-container{
+    flex: 1;
+}
+.banner-img-container img{
+    width: 100%;
+}
