@@ -1,0 +1,14 @@
+table{
+    border-collapse: collapse;
+}
+td, th{
+    border: 1px solid gray;
+    padding: 3px 10px;
+}
+th {
+    background-color: antiquewhite;
+}
+tfoot td{
+    text-align: right;
+    font-size: 0.5rem;
+}
